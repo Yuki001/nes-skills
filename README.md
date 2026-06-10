@@ -8,10 +8,8 @@ NES/Famicom reverse-engineering and development skill pack.
 |-------|-------------|
 | [fceux-lua](skills/fceux-lua/SKILL.md) | Write and run FCEUX Lua scripts for NES ROM automation — screenshots, PPU memory dumps (CHR/nametable/palette), automated joypad input, code execution tracing, and API discovery. Bundles FCEUX 2.6.6 for Windows. |
 | [retrodisasm](skills/retrodisasm/SKILL.md) | Disassemble NES and CHIP-8 ROMs into bit-perfect reassemblable assembly using retrodisasm. Supports ca65/asm6/nesasm/retroasm output, CDL-assisted code/data separation, batch processing, and output verification. Bundles prebuilt binaries for Windows/macOS/Linux. |
-| *nes-format* | *Planned* — NES ROM format reference (.nes / iNES 2.0 header, mapper docs). |
-| *6502-assembly* | *Planned* — 6502 assembly language reference and patterns for NES reverse-engineering. |
-
-> **TODO:** `nes-format` and `6502-assembly` are on another work machine — will be committed next sync.
+| [6502-assembly](skills/6502-assembly/SKILL.md) | 6502 assembly language reference — instruction set, addressing modes, common algorithms (16-bit math, multiply, divide), optimization, and platform-specific patterns for NES, C64, Apple II, Atari, and other 6502-based systems. |
+| [nes-format](skills/nes-format/SKILL.md) | NES ROM format reference — iNES/NES 2.0 headers, mapper documentation, UNIF format, and device ID table for Vs. System, PlayChoice-10, and extended consoles. |
 
 ## Typical Workflow
 
@@ -34,10 +32,8 @@ NES/FC 逆向与开发技能包。
 |------|------|
 | [fceux-lua](skills/fceux-lua/SKILL.md) | 编写和运行 FCEUX Lua 脚本，实现 NES ROM 自动化 — 截图、PPU 内存转储（CHR/命名表/调色板）、自动手柄输入、代码执行追踪以及 API 发现。附带 Windows 版 FCEUX 2.6.6。 |
 | [retrodisasm](skills/retrodisasm/SKILL.md) | 使用 retrodisasm 将 NES 和 CHIP-8 ROM 反汇编为可精确还原的汇编代码。支持 ca65/asm6/nesasm/retroasm 输出、CDL 辅助代码/数据分离、批量处理和输出验证。附带 Windows/macOS/Linux 预编译二进制。 |
-| *nes-format* | *计划中* — NES ROM 格式参考（.nes / iNES 2.0 头、Mapper 文档）。 |
-| *6502-assembly* | *计划中* — 6502 汇编参考与 NES 逆向常用模式。 |
-
-> **TODO:** `nes-format` 和 `6502-assembly` 在另一台工作电脑上，下次同步时提交。
+| [6502-assembly](skills/6502-assembly/SKILL.md) | 6502 汇编语言参考 — 指令集、寻址模式、常用算法（16 位数学、乘法、除法）、优化技巧，以及 NES、C64、Apple II、Atari 等 6502 平台的特定模式。 |
+| [nes-format](skills/nes-format/SKILL.md) | NES ROM 格式参考 — iNES/NES 2.0 头、Mapper 文档、UNIF 格式，以及 Vs. System、PlayChoice-10 和扩展控制台的设备 ID 表。 |
 
 ## 典型工作流
 
